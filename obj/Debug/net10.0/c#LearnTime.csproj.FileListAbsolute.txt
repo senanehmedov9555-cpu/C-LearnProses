@@ -1,0 +1,14 @@
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\bin\Debug\net10.0\c#LearnTime.exe
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\bin\Debug\net10.0\c#LearnTime.deps.json
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\bin\Debug\net10.0\c#LearnTime.runtimeconfig.json
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\bin\Debug\net10.0\c#LearnTime.dll
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\bin\Debug\net10.0\c#LearnTime.pdb
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.AssemblyInfoInputs.cache
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.AssemblyInfo.cs
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.csproj.CoreCompileInputs.cache
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.dll
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\refint\c#LearnTime.dll
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.pdb
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\c#LearnTime.genruntimeconfig.cache
+C:\Users\Quba FRITL_13\source\repos\c#LearnTime\obj\Debug\net10.0\ref\c#LearnTime.dll
